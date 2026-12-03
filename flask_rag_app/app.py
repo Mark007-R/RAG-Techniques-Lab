@@ -91,7 +91,7 @@ Context:
 
 Answer:"""
 
-# prompt = ChatPromptTemplate.from_template(template)
+prompt = ChatPromptTemplate.from_template(template)
 # llm = ChatOllama(model="gemma3:4b")   # Ensure Ollama server is running & model pulled
 
 from langchain_huggingface import HuggingFacePipeline

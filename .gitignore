@@ -5,6 +5,7 @@
 
 # Text files
 *.txt
+!requirements.txt
 *.txt.local
 *.txt.*.local
 

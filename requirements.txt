@@ -1,0 +1,16 @@
+# Flask RAG app (flask_rag_app/app.py)
+flask>=3.0
+python-dotenv>=1.0
+requests>=2.31
+beautifulsoup4>=4.12
+langchain-core>=1.0,<2
+langchain-community>=0.4,<0.4.2   # 0.4.2 removed ChatOllama, which app.py imports
+langchain-text-splitters>=1.0
+langchain-huggingface>=1.0
+sentence-transformers>=5.0
+transformers>=5.0
+torch>=2.2
+faiss-cpu>=1.9
+
+# The notebooks use the older langchain 0.x API (langchain.prompts, langchain.text_splitter)
+# and install their own packages in their first %pip cells, e.g. weaviate-client, langchain<1.

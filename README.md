@@ -44,6 +44,22 @@ Specifies files and directories to be excluded from version control, such as tem
 
 ---
 
+## 🚀 How to Run the Flask App
+
+```bash
+git clone https://github.com/Mark007-R/RAG-Techniques-Lab.git
+cd RAG-Techniques-Lab
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+cd flask_rag_app
+python app.py                      # http://127.0.0.1:5000
+```
+
+On startup the app scrapes the Wikipedia "Machine learning" page into `b.txt`, builds a FAISS index with `all-MiniLM-L6-v2` embeddings, and answers with a local `distilgpt2` model. The first run downloads both models, so it needs internet access. No API key is required.
+
+---
+
 ## 🎯 Key Highlights
 
 - Multiple RAG implementations with different similarity and embedding backends.  
